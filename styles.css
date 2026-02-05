@@ -77,3 +77,105 @@ h6 {
 }
 
 /* Project CSS */
+
+.roboto-text {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.playfair-display-text {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  min-height: 450px;
+  background-color: #006b80;
+  overflow: hidden;
+  z-index: -2;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -60px;
+  height: 50px;
+  background-color: white;
+  z-index: -1;
+  transform: skewY(351deg) scale(6);
+}
+.about-content {
+  margin-top: 4.5rem;
+  box-shadow: 10px 10px 20px rgb(0 0 0 / 0.25);
+  display: flex;
+  gap: 30px;
+}
+
+.about-img-container {
+  display: flex;
+  position: relative;
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+
+.about-img-container > h1 {
+  width: 100%;
+  font-size: 3rem;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.about-img {
+  object-fit: cover;
+  width: 300px;
+  height: 300px;
+  transform: scale(1.2);
+  flex-shrink: 0;
+}
+
+.about-me {
+  background-color: rgb(255, 255, 255);
+  max-width: 800px;
+  display: flex;
+  gap: 1.5rem;
+  flex-direction: column;
+  padding: 0 40px 0 25px;
+}
+
+.about-me > p {
+  color: rgb(86, 86, 86);
+  font-weight: 500;
+}
+.about-me > h1 {
+  margin-top: 1.5rem;
+}
+
+.about-me.links {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  gap: 30px;
+}
+
+.about-me.links > img {
+  height: 27px;
+  width: 27px;
+  transition: transform;
+}
+
+.about-me.links > img:hover {
+  transform: scale(1.2);
+}
