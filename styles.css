@@ -78,6 +78,12 @@ h6 {
 
 /* Project CSS */
 
+:root {
+  --primary-color: #006b80;
+  --secondary-color: white;
+  --secondary-text: rgb(86, 86, 86);
+}
+
 .roboto-text {
   font-family: "Roboto", sans-serif;
   font-optical-sizing: auto;
@@ -99,9 +105,9 @@ header {
   justify-content: center;
   align-items: start;
   min-height: 450px;
-  background-color: #006b80;
+  background-color: var(--primary-color);
   overflow: hidden;
-  z-index: -2;
+  isolation: isolate;
 }
 
 header::before {
@@ -111,7 +117,7 @@ header::before {
   right: 0;
   bottom: -60px;
   height: 50px;
-  background-color: white;
+  background-color: var(--secondary-color);
   z-index: -1;
   transform: skewY(351deg) scale(6);
 }
@@ -126,7 +132,7 @@ header::before {
   display: flex;
   position: relative;
   text-align: center;
-  color: rgb(255, 255, 255);
+  color: var(--secondary-color);
 }
 
 .about-img-container > h1 {
@@ -147,7 +153,7 @@ header::before {
 }
 
 .about-me {
-  background-color: rgb(255, 255, 255);
+  background-color: var(--secondary-color);
   max-width: 800px;
   display: flex;
   gap: 1.5rem;
@@ -156,7 +162,7 @@ header::before {
 }
 
 .about-me > p {
-  color: rgb(86, 86, 86);
+  color: var(--secondary-text);
   font-weight: 500;
 }
 .about-me > h1 {
@@ -177,5 +183,84 @@ header::before {
 }
 
 .about-me.links > img:hover {
-  transform: scale(1.2);
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+main {
+  margin-top: 2rem;
+}
+
+.proj-section {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.proj-section > h1 {
+  font-weight: 500;
+  font-size: 2.5rem;
+}
+
+.projects {
+  margin-top: 1rem;
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 340px));
+  justify-content: center;
+  gap: 3rem;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 4px 7px 1px rgb(0 0 0 / 0.25);
+  min-height: 380px;
+  transition: transform;
+}
+
+.info:hover {
+  transform: scale(1.01);
+}
+
+.proj-img {
+  background-color: red;
+  color: var(--secondary-color);
+  padding: 4rem;
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.projects.icons {
+  display: flex;
+  padding: 0.5rem 1rem 0.5rem;
+  justify-content: space-between;
+  font-size: 1.3rem;
+}
+
+.projects > div > p {
+  padding: 0 1rem;
+  color: var(--secondary-text);
+  font-weight: 500;
+}
+
+.project.icons.img {
+  display: flex;
+  place-items: center;
+  gap: 10px;
+}
+
+.project.icons.img > img {
+  height: 25px;
+  width: 25px;
+  transition: transform;
+}
+
+.project.icons.img > img:hover {
+  height: 25px;
+  width: 25px;
+  transform: scale(1.1);
+  cursor: pointer;
 }
