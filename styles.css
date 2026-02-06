@@ -132,6 +132,7 @@ header::before {
   display: flex;
   position: relative;
   text-align: center;
+  flex-shrink: 0;
   color: var(--secondary-color);
 }
 
@@ -263,4 +264,154 @@ main {
   width: 25px;
   transform: scale(1.1);
   cursor: pointer;
+}
+
+footer {
+  margin-top: 6rem;
+  display: flex;
+  justify-content: center;
+  background-color: var(--primary-color);
+  color: white;
+  gap: 25px;
+  padding: 50px 20px 50px 20px;
+}
+
+.left-side {
+  display: flex;
+  flex-direction: column;
+}
+
+.left-side > h1 {
+  margin-bottom: 1rem;
+}
+
+.left-side-set {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.left-side-set > img {
+  height: 23px;
+  width: 23px;
+  place-self: center;
+  filter: brightness(0) invert(1);
+}
+
+.left-side-icons {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.left-side-icons > img {
+  width: 30px;
+  height: 30px;
+}
+
+.left-side-icons > img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.in-touch {
+  padding-right: 25px;
+  margin-bottom: 20px;
+}
+
+.address {
+  margin-bottom: 15px;
+}
+
+@media (max-width: 1200px) /* Tablet */ {
+  .projects {
+    grid-template-columns: repeat(2, minmax(200px, 340px));
+  }
+
+  header {
+    padding-top: 20px;
+    min-height: 480px;
+  }
+
+  .about-content {
+    max-width: 1050px;
+    min-height: 300px;
+    margin-right: 25px;
+    margin-left: 40px;
+  }
+
+  .about-me {
+    padding-bottom: 15px;
+  }
+
+  .about-img-container > h1 {
+    top: 0;
+    left: 0;
+    transform: translateX(8rem) translateY(-6rem);
+  }
+}
+
+@media (max-width: 780px) {
+  header::before {
+    transform: skewY(351deg) scale(10) translateY(-21px);
+  }
+
+  .proj-section {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .projects {
+    grid-template-columns: repeat(1, minmax(200px, 480px));
+  }
+
+  .about-content {
+    margin-top: 4.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    box-shadow: none;
+    place-items: center;
+    margin-top: 30px;
+  }
+
+  .about-img-container > h1 {
+    width: 100%;
+    font-size: 3rem;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  footer {
+    flex-direction: column;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .left-side {
+    text-align: center;
+    place-items: center;
+    padding: 0 25px 0 25px;
+  }
+
+  .left-side > h1 {
+    text-align: center;
+  }
+
+  .left-side-icons {
+    margin: 0 auto;
+  }
+
+  .right-side > img {
+    width: 100%;
+    object-fit: fill;
+  }
 }
